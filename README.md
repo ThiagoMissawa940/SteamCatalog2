@@ -49,9 +49,43 @@ Um site moderno e responsivo para explorar filmes e séries com dados em tempo r
    const API_KEY = 'sua_chave_api_real_aqui';
    ```
 
-2. **Abra o site**:
+### 3. Fazer Deploy Online
+
+#### Opção 1: GitHub Pages (Recomendado)
+
+1. Crie um repositório no GitHub
+2. Faça upload dos arquivos do projeto
+3. Vá para Settings > Pages
+4. Selecione "Deploy from a branch" e escolha "main"
+5. Seu site estará disponível em: `https://seuusuario.github.io/nome-do-repositorio`
+
+#### Opção 2: Netlify
+
+1. Acesse [Netlify](https://www.netlify.com/)
+2. Arraste a pasta do projeto para o deploy
+3. Seu site estará online em poucos segundos
+
+#### Opção 3: Vercel
+
+1. Acesse [Vercel](https://vercel.com/)
+2. Conecte seu repositório GitHub
+3. Deploy automático será feito
+
+### 4. Executar Localmente
+
+1. **Abra o site**:
    - Abra o arquivo `index.html` no seu navegador
-   - Ou use um servidor local como Live Server (extensão do VS Code)
+   - Ou use um servidor local:
+   ```bash
+   # Com Python
+   python -m http.server 8000
+   
+   # Com Node.js (http-server)
+   npx http-server
+   
+   # Com Live Server (extensão do VS Code)
+   # Clique com botão direito no index.html > Open with Live Server
+   ```
 
 ## 📁 Estrutura do Projeto
 
